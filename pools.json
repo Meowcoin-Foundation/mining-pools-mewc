@@ -847,5 +847,12 @@
     "addresses": [],
     "tags": ["koinium.com"],
     "link": "https://koinium.it/"
+  },
+  {
+    "id": 121,
+    "name": "Blazecoin Pool",
+    "addresses": ["MQrCT8S7mKsDQJQGWQt8HWYHcHWKca543t"],
+    "tags": [],
+    "link": "https://blazecoin.co.uk/Mining"
   }
 ]
